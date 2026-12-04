@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Analyze Dart on save",
+      "trigger": "PostFileSave",
+      "description": "Runs flutter analyze whenever a Dart file is saved, so lint errors are caught straight away.",
+      "matcher": "\\.dart$",
+      "action": {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tool/flutter_check.ps1 -Mode analyze",
+        "timeout": 120
+      }
+    }
+  ]
+}

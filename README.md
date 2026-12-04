@@ -135,3 +135,17 @@ All data goes through `FriendRepository` in `lib/services/friend_repository.dart
 No screen code changes. A real compass works the same way through `HeadingSource`.
 
 Not done yet: there's no HTTP repository and no real GPS or compass. Messages and the meeting point don't survive a reload in the simulation. Walkway data exists only for the sample venue, and alerts only show inside the open app (no browser or phone notifications).
+
+## Built with Kiro
+
+This project was built with [Kiro](https://kiro.dev). The `.kiro/` folder contains:
+
+- `.kiro/steering/`: product, tech and structure guidance that Kiro follows on every request.
+- `.kiro/hooks/`: `analyze-on-save` runs `flutter analyze` when a Dart file is saved; `test-after-task` runs the full test suite after each spec task.
+- `.kiro/specs/real-location-and-compass/`: requirements, design and task plan for the next feature (device GPS and compass).
+
+Property-based tests for the indoor router are in `test/venue_router_property_test.dart`.
+
+## License
+
+[MIT](LICENSE)

@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests after each spec task",
+      "trigger": "PostTaskExec",
+      "description": "Runs the full Flutter test suite (widget and property-based tests) after every spec task.",
+      "action": {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tool/flutter_check.ps1 -Mode test",
+        "timeout": 600
+      }
+    }
+  ]
+}
